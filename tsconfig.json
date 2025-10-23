@@ -1,0 +1,38 @@
+{
+  "compilerOptions": {
+    "rootDir": "src",
+    "outDir": "dist",
+
+    // Usamos CommonJS para módulos, más compatible con Node.js sin complicaciones
+    "module": "commonjs",
+
+    // Target moderno, compatible con versiones recientes de Node.js
+    "target": "es2020",
+
+    // Incluye tipos de Node.js para autocompletado y tipos
+    "types": ["node"],
+
+    // Opciones para generación de archivos y debugging
+    "sourceMap": true,
+    "declaration": true,
+    "declarationMap": true,
+
+    // Opciones estrictas de tipado
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+
+    // Otras opciones recomendadas
+    "skipLibCheck": true,
+    "isolatedModules": false,
+
+    // No es necesario para CommonJS
+    "jsx": "react-jsx",
+
+    // Desactiva opciones para ES Modules que causaban problemas
+    "verbatimModuleSyntax": false,
+    "moduleDetection": "legacy",
+    "noUncheckedSideEffectImports": false
+  },
+  "include": ["src"]
+}
